@@ -1,0 +1,16 @@
+{
+  "name": "express-basic-todo",
+  "version": "1.0.0",
+  "description": "- Init Node.js Project - Install express - Add script start: index.js - Create express server, LISTEN 8088 - Apply express json middleware (index.js) - Apply error handling middleware (index.js) - Create todo-router.js and create router level middleware in it - Binding todo router middleware to app object (PATH: /todos) - Register todo CRUD Endpoint   - GET /todos   - GET /todos/:id   - POST /todos   - PATCH /todos/:id   - DELETE /todos/:id",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
